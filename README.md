@@ -12,7 +12,7 @@ Tracking, Konto oder Cloud.
 - Alle Versionen: [Releases](https://github.com/Mansaylon/Gallus-Image/releases)
 
 Jedes Release enthält das Setup (`Gallus-Image-x.y.z-Setup.exe`), die portable Version (`…-portable.zip`)
-und die Prüfsummen (`SHA256SUMS.txt`). Ab Version 0.5.9 sucht Gallus-Image hier selbst nach neuen Versionen
+und die Prüfsummen (`SHA256SUMS.txt`). Ab Version 0.6.0 sucht Gallus-Image hier selbst nach neuen Versionen
 (abschaltbar unter Einstellungen → Aktualisierung).
 
 Dieses Repository enthält nur die veröffentlichten Versionen, nicht den Quellcode.
