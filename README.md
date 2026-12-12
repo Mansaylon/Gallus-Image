@@ -19,7 +19,7 @@ Dieses Repository enthält nur die veröffentlichten Versionen, nicht den Quellc
 
 ## Fragen, Fehler, Ideen
 
-Discord-Server der Gallus-Freeware: <https://discord.gg/TBEv5qRVp>
+Discord-Server der Gallus-Freeware: <https://discord.gg/HbPzfcP6Xh>
 
 ## Lizenz
 
